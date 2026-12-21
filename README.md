@@ -1,0 +1,23 @@
+# Inkfinitee Club
+
+Online store for Inkfinitee Club, Chennai. Orders are sent as a WhatsApp message.
+
+## Put the site online
+
+1. In this repository, open **Settings**, then **Pages**.
+2. Under **Source**, choose **Deploy from a branch**.
+3. Choose the **main** branch and the **/ (root)** folder, then **Save**.
+4. Wait a minute or two and refresh the page. The site link appears at the top.
+
+## Change names and prices
+
+Open `products.js`, press the pencil icon, edit, then press **Commit changes**.
+When the real prices are in, set `showSampleLabels` to `false`.
+
+## Files
+
+- `index.html`: the website
+- `products.js`: tees and prices
+- `img/`: photos. Files starting with `s-` are the slider cutouts and `b-` are the blank tees in the print studio.
+
+To replace a photo, upload a new one with the same file name.
