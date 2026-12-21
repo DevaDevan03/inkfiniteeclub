@@ -17,7 +17,9 @@ When the real prices are in, set `showSampleLabels` to `false`.
 ## Files
 
 - `index.html`: the website
-- `products.js`: tees and prices
+- `products.js`: tees and prices, used by every page
+- `ayyappa-t-shirts.html`, `krishna-t-shirts.html`, `custom-t-shirt-printing-chennai.html`, `bulk-t-shirt-printing-chennai.html`: pages for Google searches, styled by `pages.css`
+- `sitemap.xml`: list of pages for Google
 - `img/`: photos. Files starting with `s-` are the slider cutouts and `b-` are the blank tees in the print studio.
 
 To replace a photo, upload a new one with the same file name.
