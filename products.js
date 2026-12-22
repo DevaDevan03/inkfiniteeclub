@@ -4,6 +4,9 @@ window.INK = {
   // Change true to false once your real prices are in. This hides the "Sample price" labels.
   showSampleLabels: true,
 
+  // Snow, lights and Christmas decorations. Change true to false after the season.
+  christmas: true,
+
   // Each tee: [photo code, NAME, big word behind the model, theme, PRICE, tee colour, ...]
   // Change the name, big word, colour name and price. Leave the photo code and everything after the colour name as they are.
   tees: [
