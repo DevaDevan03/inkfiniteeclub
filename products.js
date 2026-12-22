@@ -19,6 +19,9 @@ window.INK = {
     ['snow','Rockstar Snowman','ROCKSTAR','Christmas',549,'Black','#141414','#a7c6da',0,3,1,0.654]
   ],
 
+  // Plain tees with no print: price for every colour
+  plainTee: 349,
+
   // Custom tee: starting price, extra for a large print, extra for oversized fit
   customTee: 499,
   largePrint: 100,
